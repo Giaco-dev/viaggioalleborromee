@@ -1,0 +1,7 @@
+@keyframes bob { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+@keyframes drift { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(6px); } }
+@keyframes pulseGlow { 0%,100% { box-shadow: 0 0 0 0 rgba(44,141,105,0.24); } 50% { box-shadow: 0 0 0 10px rgba(44,141,105,0); } }
+
+.hero-art img { animation: bob 6s ease-in-out infinite; }
+.hero-copy .button-primary { animation: pulseGlow 2.8s ease-in-out infinite; }
+.section-glass { animation: drift 10s ease-in-out infinite; }

@@ -1,0 +1,9 @@
+.quiz-controls { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; margin-bottom: 1rem; }
+.quiz-card { display: grid; gap: 1rem; }
+.quiz-question { padding: 1rem; border-radius: 20px; background: rgba(247,251,255,0.95); }
+.quiz-options { display: grid; gap: 0.7rem; }
+.quiz-option { border: 1px solid rgba(15, 76, 129, 0.14); background: white; border-radius: 16px; padding: 0.8rem 1rem; cursor: pointer; text-align: left; }
+.quiz-option.correct { background: rgba(44,141,105,0.16); }
+.quiz-option.wrong { background: rgba(216,178,75,0.16); }
+.quiz-feedback { font-weight: 700; }
+.quiz-summary { padding: 1rem; border-radius: 18px; background: linear-gradient(135deg, rgba(15,76,129,0.12), rgba(44,141,105,0.12)); }

@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Bella?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardini a terrazze",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 2,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Madre?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardino botanico",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 3,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola dei Pescatori?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Vicoli e barche",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 4,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Bella?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Palazzo",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 5,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Madre?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Camelie",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 6,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola dei Pescatori?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Reti",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 7,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Bella?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardini a terrazze",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 8,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Madre?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardino botanico",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 9,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola dei Pescatori?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Vicoli e barche",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 10,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Bella?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Palazzo",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 11,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Madre?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Camelie",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 12,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola dei Pescatori?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Reti",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 13,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Bella?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardini a terrazze",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 14,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Madre?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardino botanico",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 15,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola dei Pescatori?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Vicoli e barche",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 16,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Bella?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Palazzo",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 17,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Madre?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Camelie",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 18,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola dei Pescatori?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Reti",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 19,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Bella?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardini a terrazze",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 20,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Madre?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardino botanico",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 21,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola dei Pescatori?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Vicoli e barche",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 22,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Bella?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Palazzo",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 23,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Madre?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Camelie",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 24,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola dei Pescatori?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Reti",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 25,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Bella?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardini a terrazze",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 26,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Madre?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardino botanico",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 27,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola dei Pescatori?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Vicoli e barche",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 28,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Bella?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Palazzo",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 29,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Madre?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Camelie",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 30,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola dei Pescatori?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Reti",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 31,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Bella?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardini a terrazze",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 32,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola Madre?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Giardino botanico",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 33,
+    "difficulty": "facile",
+    "question": "Qual è il punto più caratteristico dell'isola dei Pescatori?",
+    "options": ["Giardini a terrazze", "Giardino botanico", "Vicoli e barche"],
+    "answer": "Vicoli e barche",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 34,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Bella?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Palazzo",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 35,
+    "difficulty": "facile",
+    "question": "Quale elemento è associato all'isola Madre?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Camelie",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 36,
+    "difficulty": "medio",
+    "question": "Quale elemento è associato all'isola Bella?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Palazzo",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 37,
+    "difficulty": "medio",
+    "question": "Quale elemento è associato all'isola Madre?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Camelie",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 38,
+    "difficulty": "medio",
+    "question": "Quale elemento è associato all'isola dei Pescatori?",
+    "options": ["Palazzo", "Camelie", "Reti"],
+    "answer": "Reti",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 39,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 40,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 41,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 42,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 43,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 44,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 45,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 46,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 47,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 48,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 49,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 50,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 51,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 52,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 53,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 54,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 55,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 56,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 57,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 58,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 59,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 60,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 61,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 62,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 63,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 64,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 65,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 66,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 67,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 68,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 69,
+    "difficulty": "medio",
+    "question": "Quale animale è simbolo delle acque calme del lago?",
+    "options": ["Cigno", "Lupo", "Tartaruga"],
+    "answer": "Cigno",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 70,
+    "difficulty": "medio",
+    "question": "Quale pianta è particolarmente associata ai giardini di Isola Madre?",
+    "options": ["Camelia", "Pino silvestre", "Quercia"],
+    "answer": "Camelia",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 71,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 72,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 73,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 74,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 75,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 76,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 77,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 78,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 79,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 80,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 81,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 82,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 83,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 84,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 85,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 86,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 87,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 88,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 89,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 90,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 91,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 92,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 93,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 94,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 95,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 96,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 97,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 98,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 99,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  },
+  {
+    "id": 100,
+    "difficulty": "difficile",
+    "question": "Perché il paesaggio delle isole fu trasformato con cura tra il XVI e il XVIII secolo?",
+    "options": ["Per esibire prestigio e potere", "Per creare un porto commerciale", "Per evitare i venti"],
+    "answer": "Per esibire prestigio e potere",
+    "explanation": "Le isole furono modellate come luoghi di rappresentanza, cultura e bellezza."
+  }
+]

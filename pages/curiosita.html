@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curiosità - Isole Borromee</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+  </head>
+  <body>
+    <div class="site-shell page-shell">
+      <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="Torna alla homepage">
+          <span class="brand-mark">◉</span>
+          <span>Le Isole Borromee</span>
+        </a>
+        <div class="header-controls">
+          <select class="language-select" id="language-selector" aria-label="Seleziona lingua">
+            <option value="it">Italiano</option>
+            <option value="en">English</option>
+            <option value="hu">Magyar</option>
+          </select>
+          <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+        <nav class="site-nav" aria-label="Navigazione principale">
+          <a href="../index.html">Home</a>
+          <a href="storia.html">Storia</a>
+          <a href="flora.html">Flora</a>
+          <a href="fauna.html">Fauna</a>
+          <a href="personaggi.html">Personaggi</a>
+          <a href="leggende.html">Leggende</a>
+          <a href="curiosita.html">Curiosità</a>
+          <a href="missioni.html">Missioni</a>
+          <a href="quiz.html">Quiz</a>
+        </nav>
+      </header>
+
+      <main class="page-content">
+        <section class="section-glass page-hero">
+          <p class="eyebrow">Curiosità</p>
+          <h1>40 curiosità per scoprire il lago da un altro punto di vista</h1>
+          <p class="lead">Ogni curiosità è pensata per aiutare a osservare il territorio con occhi nuovi, tra architettura, natura e storia.</p>
+        </section>
+
+        <section class="section-glass page-card">
+          <div class="filter-bar" role="toolbar" aria-label="Filtra curiosità">
+            <button class="filter-chip active" data-filter="tutte">Tutte</button>
+            <button class="filter-chip" data-filter="storia">Storia</button>
+            <button class="filter-chip" data-filter="flora">Flora</button>
+            <button class="filter-chip" data-filter="fauna">Fauna</button>
+          </div>
+          <div class="curiosity-list">
+            <article class="card" data-category="storia">
+              <h3>Le isole furono modellate come scenari di potere</h3>
+              <p>Il disegno dei giardini e delle terrazze non era soltanto estetico: era un linguaggio di prestigio.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>Le piante esotiche erano un segno di prestigio</h3>
+              <p>Le specie raccolte nei giardini servivano a dimostrare apertura culturale e capacità di sperimentazione.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>Gli uccelli ornamentali erano parte dell’allestimento</h3>
+              <p>Molti animali erano osservati come elementi di spettacolo e di equilibrio estetico.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>Il lago ha sempre attirato viaggiatori</h3>
+              <p>La sua bellezza era già nota agli occhi di scrittori e nobili, che ne fecero una meta di riferimento.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>Il clima è favorevole a specie rare</h3>
+              <p>La mistura di umidità e sole permette a molte piante di prosperare in modo straordinario.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>La famiglia Borromeo acquistò le isole nel XVI secolo</h3>
+              <p>I Borromeo erano una delle famiglie più influenti di Milano e trasformarono queste rocce in simboli di potenza.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>Isola Bella è stata costruita dal nulla</h3>
+              <p>Prima del 1632, era solo una roccia selvaggia. La trasformazione durò decenni e costò una fortuna.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>Isola Madre ha il giardino più antico della Lombardia</h3>
+              <p>Fondato nel 1500, contiene specie botaniche che resistono raramente in Europa settentrionale.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>Il lago ospita un ecosistema di pesci d'acqua dolce</h3>
+              <p>Persici, lucci e coregoni sono i protagonisti invisibili delle acque del Maggiore.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>La tradizione dei pescatori risale al Medioevo</h3>
+              <p>Isola dei Pescatori era già un centro vitale quando le altre isole erano ancora selvagge.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>Gli agrumi crescono sui balconi del lago</h3>
+              <p>Il clima temperato permette di coltivare limoni e aranci persino a settembre.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>Le lontre potrebbero tornare nel Maggiore</h3>
+              <p>Assenti da decenni, progetti di conservazione hanno reintrodotto questa specie in altri laghi lombardi.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>Il palazzo di Isola Bella ha 37 stanze</h3>
+              <p>Oggi ne sono accessibili solo 9, ma ogni angolo racconta storie di lusso barocco.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>L'Isola Madre ospita oltre 200 specie di piante</h3>
+              <p>Orchidee, magnolie, camelie: un'enciclopedia botanica a cielo aperto.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>Gli aironi grigi nidificano attorno al lago</h3>
+              <p>Sono i pescatori più efficienti: catturano il pesce in pochi secondi.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>Napoleone Bonaparte visitò il lago nel 1797</h3>
+              <p>La sua impressione della bellezza del paesaggio è documentata in lettere personali.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>La camelia giapponese è la regina dei giardini</h3>
+              <p>Su Isola Madre fiorisce ogni febbraio, accanto agli ulivi selvatici.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>Le rondini costruiscono nidi sotto i tetti delle case</h3>
+              <p>Arrivano a maggio dalle Africa sub-sahariana e partono in agosto.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>I giardini dell'Isola Bella seguono una geometria rigorosa</h3>
+              <p>Ogni terrazza, ogni aiuola è programmata per creare una composizione armonica.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>Il loto d'Egitto cresce negli stagni di Isola Madre</h3>
+              <p>Simbolo di rinascita, fiorisce quando le temperature raggiungono i 25 gradi.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>Le anguille migrano dal Lago Maggiore all'Atlantico</h3>
+              <p>Percorrono una distanza di 6000 km per tornare al Sargasso a riprodursi.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>La cappella di Isola Bella contiene una scultura del Bernini</h3>
+              <p>Un'opera minore ma preziosa del maestro barocco che vale milioni.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>Le azalee fiammeggianti su Isola Madre creano uno spettacolo primaverile</h3>
+              <p>La varietà e il numero di esemplari ne fanno uno dei giardini più rigogliosi d'Italia.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>Il cigno è arrivato al lago solo nel XX secolo</h3>
+              <p>Prima era sconosciuto: oggi vivono diverse coppie e nidificano ogni primavera.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>La barca di lusso era il simbolo di prestigio nel XVI secolo</h3>
+              <p>I Borromeo possedevano una flotta di gondole e vascelli decorati con oro e marmo.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>L'ibisco gigante cresce più di 4 metri su Isola Madre</h3>
+              <p>Resistente al freddo, questa specie tropicale si sente a casa nel clima del lago.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>La trota di lago è un predatore elegante</h3>
+              <p>Può pesare 10 kg e vivere oltre 15 anni nelle acque profonde del Maggiore.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>Il sistema di acquedotti di Isola Bella è un capolavoro di ingegneria</h3>
+              <p>Alimenta le fontane e i giardini senza l'uso di pompe: sfrutta solo la gravità.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>La glicina copre completamente alcuni muri di Isola Bella</h3>
+              <p>In maggio, quando fiorisce, crea un effetto violetto spettacolare.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>Le libellule sono gli insetti più efficienti del lago</h3>
+              <p>Catturano il 95% dei loro bersagli, rendendole le migliori predatrici aeree.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>Isola dei Pescatori ha mantenuto l'urbanistica medievale</h3>
+              <p>Le case costruite una sull'altra, gli archi e i vicoli stretti risalgono al Medioevo.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>Le peonie sul lago fioriscono tra maggio e giugno</h3>
+              <p>Simbolo di ricchezza nei giardini orientali, qui prosperano naturalmente.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>I pesci siluro stanno invadendo il lago</h3>
+              <p>Questa specie invasiva dal Danubio minaccia gli ecosistemi locali dal 2010.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>Il teatro di Isola Bella ospitava rappresentazioni di marionette</h3>
+              <p>Era il palcoscenico del divertimento della corte Borromeo nel Settecento.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>La magnolia è il fiore preferito di Isola Madre</h3>
+              <p>Esistono oltre 15 varietà diverse nel giardino, alcune molto rare.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>Le testuggini d'acqua nidificano sulle rocce delle isole</h3>
+              <p>Specie protetta, depongono le uova in piccole buche durante l'estate.</p>
+            </article>
+            <article class="card" data-category="storia">
+              <h3>La grotta di Isola Bella nascondeva anticamente reliquie sacre</h3>
+              <p>Una camera sottoterra collegava il palazzo ai passaggi di fuga durante i tumulti.</p>
+            </article>
+            <article class="card" data-category="flora">
+              <h3>Le bambù crescono nei giardini protetti dalle mura</h3>
+              <p>Introdotti dall'Oriente, si sono adattati perfettamente al microclima del lago.</p>
+            </article>
+            <article class="card" data-category="fauna">
+              <h3>Le sanguisughe mediche vivono ancora nelle acque profonde</h3>
+              <p>Un tempo estratte per uso medico, oggi sono un indicatore di qualità ecologica.</p>
+            </article>
+        </section>
+      </main>
+    </div>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/app.js"></script>
+    <script>
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.curiosity-list .card');
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          chips.forEach((item) => item.classList.remove('active'));
+          chip.classList.add('active');
+          const filter = chip.dataset.filter;
+          cards.forEach((card) => {
+            const match = filter === 'tutte' || card.dataset.category === filter;
+            card.style.display = match ? 'block' : 'none';
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

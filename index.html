@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Scopri le Isole Borromee come un museo digitale vivo: storia, natura, architettura, leggende e missioni per famiglie, turisti e bambini." />
+    <meta name="keywords" content="Isole Borromee, Lago Maggiore, guida interattiva, storia Borromeo, giardini, turismo" />
+    <meta name="author" content="Giacomo" />
+    <meta property="og:title" content="Guida alle Isole Borromee" />
+    <meta property="og:description" content="Un viaggio immersivo tra storia, natura e avventura sulle Isole Borromee." />
+    <meta property="og:type" content="website" />
+    <title>Guida alle Isole Borromee | Museo digitale del Lago Maggiore</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Torna alla homepage">
+          <span class="brand-mark">◉</span>
+          <span>Le Isole Borromee</span>
+        </a>
+        <div class="header-controls">
+          <select class="language-select" id="language-selector" aria-label="Seleziona lingua">
+            <option value="it">Italiano</option>
+            <option value="en">English</option>
+            <option value="hu">Magyar</option>
+          </select>
+          <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+        <nav class="site-nav" aria-label="Navigazione principale">
+          <a href="index.html" data-i18n="home">Home</a>
+          <a href="pages/storia.html" data-i18n="storia">Storia</a>
+          <a href="pages/flora.html" data-i18n="flora">Flora</a>
+          <a href="pages/fauna.html" data-i18n="fauna">Fauna</a>
+          <a href="pages/personaggi.html" data-i18n="personaggi">Personaggi</a>
+          <a href="pages/leggende.html" data-i18n="leggende">Leggende</a>
+          <a href="pages/curiosita.html" data-i18n="curiosita">Curiosità</a>
+          <a href="pages/missioni.html" data-i18n="missioni">Missioni</a>
+          <a href="pages/quiz.html" data-i18n="quiz">Quiz</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero section-glass">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="museoDilitale">Museo digitale vivo del Lago Maggiore</p>
+            <h1 data-i18n="titleHome">Guida alle Isole Borromee</h1>
+            <p class="hero-text" data-i18n="heroText">Un viaggio immersivo tra meraviglia, scoperta e cultura: preparati a conoscere le isole come un vero esploratore, prima, durante e dopo la visita.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="pages/missioni.html" data-i18n="iniziaAvventura">Inizia l'avventura</a>
+              <a class="button button-secondary" href="pages/storia.html" data-i18n="scopriStoria">Scopri la storia</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <strong id="xp-counter">0 XP</strong>
+                <span data-i18n="esperienza">Esperienza</span>
+              </div>
+              <div>
+                <strong id="badge-counter">0 badge</strong>
+                <span data-i18n="raggiungimenti">Raggiungimenti</span>
+              </div>
+              <div>
+                <strong>40</strong>
+                <span data-i18n="curiosita">Curiosità</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <img src="images/hero-illustration.svg" alt="" />
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="isoleEsplorare">Le isole da esplorare</p>
+            <h2 data-i18n="ogniBuogo">Ogni luogo racconta una storia</h2>
+          </div>
+          <div class="card-grid">
+            <article class="card card-feature">
+              <h3 data-i18n="isolaBella">Isola Bella</h3>
+              <p data-i18n="isolaBellaDesc">Palazzi, giardini, terrazze e il teatro più spettacolare del lago.</p>
+              <a href="pages/isola-bella.html" data-i18n="isplloraPiu">Scopri di più</a>
+            </article>
+            <article class="card card-feature">
+              <h3 data-i18n="isolaMadre">Isola Madre</h3>
+              <p data-i18n="isolaMadreDesc">Un giardino botanico che si trasforma in un museo vivente di piante rare.</p>
+              <a href="pages/isola-madre.html" data-i18n="isplloraPiu">Scopri di più</a>
+            </article>
+            <article class="card card-feature">
+              <h3 data-i18n="isolaPescatori">Isola dei Pescatori</h3>
+              <p data-i18n="isolaPescatoriDesc">Vicoli, barche, reti e un tessuto urbano sospeso tra acqua e tradizione.</p>
+              <a href="pages/pescatori.html" data-i18n="isplloraPiu">Scopri di più</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="percorsoGuidato">Percorso guidato</p>
+            <h2 data-i18n="viaGgio">Un viaggio che unisce storia, natura e gioco</h2>
+          </div>
+          <div class="card-grid">
+            <article class="card card-feature">
+              <h3 data-i18n="storiaTile">Storia</h3>
+              <p data-i18n="storiaDesc">Dalla preistoria alla famiglia Borromeo, fino alle trasformazioni del Novecento.</p>
+              <a href="pages/storia.html" data-i18n="apriTimeline">Apri la timeline</a>
+            </article>
+            <article class="card card-feature">
+              <h3 data-i18n="missioniTitle">Missioni</h3>
+              <p data-i18n="missioniDesc">Completa sfide, raccogli punti e sblocca badge per diventare un vero esploratore.</p>
+              <a href="pages/missioni.html" data-i18n="vaiMissioni">Vai alle missioni</a>
+            </article>
+            <article class="card card-feature">
+              <h3 data-i18n="quizTitle">Quiz</h3>
+              <p data-i18n="quizDesc">Metti alla prova la tua conoscenza con domande a tre livelli e feedback istantanei.</p>
+              <a href="pages/quiz.html" data-i18n="provaQuiz">Prova il quiz</a>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

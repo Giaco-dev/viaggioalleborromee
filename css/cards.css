@@ -1,0 +1,16 @@
+.card {
+  padding: 1.25rem;
+  border-radius: 22px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.92), rgba(240,248,255,0.8));
+  border: 1px solid rgba(15, 76, 129, 0.12);
+  box-shadow: 0 16px 35px rgba(15, 76, 129, 0.12);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 24px 40px rgba(15, 76, 129, 0.18); }
+.card-feature { min-height: 100%; }
+.card-feature a { display: inline-flex; margin-top: 0.8rem; color: var(--lake-blue); font-weight: 700; }
+
+.info-pill { display: inline-flex; align-items: center; gap: 0.45rem; border-radius: 999px; padding: 0.35rem 0.7rem; background: rgba(44,141,105,0.14); }
+
+.species-card { display: grid; gap: 0.5rem; }
+.species-card .icon-badge { width: 48px; height: 48px; border-radius: 14px; background: linear-gradient(135deg, rgba(44,141,105,0.16), rgba(216,178,75,0.2)); display: grid; place-items: center; }
